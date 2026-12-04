@@ -2,7 +2,10 @@ return {
     "NeogitOrg/neogit",
     dependencies = {
         "nvim-lua/plenary.nvim",
-        "dlyongemallo/diffview-plus.nvim",
+        {
+            "dlyongemallo/diffview-plus.nvim",
+            version = "*",
+        },
     },
     config = function()
         local actions = require("diffview.actions")
