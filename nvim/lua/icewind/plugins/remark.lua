@@ -21,7 +21,7 @@ return {
             mode = { "n", "x" },
             desc = "[R]emark: [C]omment on line/selection",
         },
-        { "n", "<leader>mf", "<cmd>RemarkComment!<cr>", desc = "[R]emark: comment on whole [F]ile" },
-        { "n", "<leader>md", "<cmd>RemarkDone<cr>", desc = "[R]emark: [D]one, copy review to clipboard" },
+        { "<leader>mf", "<cmd>RemarkComment!<cr>", desc = "[R]emark: comment on whole [F]ile" },
+        { "<leader>md", "<cmd>RemarkDone<cr>", desc = "[R]emark: [D]one, copy review to clipboard" },
     },
 }
