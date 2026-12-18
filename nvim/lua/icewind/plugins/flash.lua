@@ -1,6 +1,5 @@
 return {
-    "folke/flash.nvim",
-    event = "VeryLazy",
+    src = "folke/flash.nvim",
     ---@type Flash.Config
     opts = {
         modes = {

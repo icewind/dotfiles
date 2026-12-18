@@ -20,10 +20,9 @@ local function get_highlights(color_scheme)
 end
 
 return {
-    "akinsho/bufferline.nvim",
+    src = "akinsho/bufferline.nvim",
     dependencies = { "nvim-tree/nvim-web-devicons" },
-    event = "VeryLazy",
-    version = "*",
+    version = vim.version.range("*"),
     opts = {
         options = {
             show_close_icon = false,

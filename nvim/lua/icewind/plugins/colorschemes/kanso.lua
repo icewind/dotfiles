@@ -1,7 +1,5 @@
 return {
-    "webhooked/kanso.nvim",
-    lazy = false,
-    priority = 1000,
+    src = "webhooked/kanso.nvim",
     opts = {
         bold = false,
         italics = false,

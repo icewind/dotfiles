@@ -15,17 +15,9 @@ map("n", "<S-L>", "<cmd>BufferLineCycleNext<cr>", { desc = "Next buffer" })
 map("n", "[b", "<cmd>BufferLineCyclePrev<cr>", { desc = "Prev buffer" })
 map("n", "]b", "<cmd>BufferLineCycleNext<cr>", { desc = "Next buffer" })
 
-local haslazy, lazy = pcall(require, "lazy.core.config")
-if haslazy and lazy.spec.plugins["bufferline"] == nil then
-    map("n", "<S-h>", "<cmd>bprevious<cr>", { desc = "Prev buffer", remap = true })
-    map("n", "<S-l>", "<cmd>bnext<cr>", { desc = "Next buffer", remap = true })
-    map("n", "[b", "<cmd>bprevious<cr>", { desc = "Prev buffer", remap = true })
-    map("n", "]b", "<cmd>bnext<cr>", { desc = "Next buffer", remap = true })
-end
-
 -- Better window close
 map("n", "<leader>q", function()
-    Snacks.bufdelete({ force = true })
+    require("snacks").bufdelete({ force = true })
 end, { desc = "Close buffer" })
 
 -- Better window navigation
@@ -84,9 +76,6 @@ map("n", "<leader>9", "<Cmd>BufferLineGoToBuffer 9<CR>")
 map("n", "<leader>e", "<cmd>lua vim.diagnostic.open_float()<CR>", {
     desc = "Show diagnostic message in float window",
 })
-
-map("n", "[d", "<cmd>lua vim.diagnostic.goto_prev()<cr>")
-map("n", "]d", "<cmd>lua vim.diagnostic.goto_next()<cr>")
 
 -- Database
 map("n", "<leader>du", "<cmd>DBUIToggle<cr>", { desc = "[D]atabase [U]i" })

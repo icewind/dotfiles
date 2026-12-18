@@ -1,5 +1,4 @@
 return {
-    "stevearc/quicker.nvim",
-    ft = "qf",
+    src = "stevearc/quicker.nvim",
     opts = {},
 }

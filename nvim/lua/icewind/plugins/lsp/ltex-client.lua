@@ -1,5 +1,4 @@
 return {
-    "icewind/ltex-client.nvim",
-    event = { "BufReadPre", "BufNewFile" },
+    src = "icewind/ltex-client.nvim",
     config = true,
 }

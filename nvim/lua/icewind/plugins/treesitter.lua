@@ -1,9 +1,6 @@
 return {
-    "nvim-treesitter/nvim-treesitter",
-    event = { "BufReadPre", "BufNewFile" },
-    branch = "main",
-    build = ":TSUpdate",
-    lazy = false,
+    src = "nvim-treesitter/nvim-treesitter",
+    version = "main",
     dependencies = {
         "windwp/nvim-ts-autotag",
     },

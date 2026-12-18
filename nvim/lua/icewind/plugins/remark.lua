@@ -1,6 +1,6 @@
 -- code review comments
 return {
-    "smnatale/remark.nvim",
+    src = "smnatale/remark.nvim",
     opts = {
         -- your configuration comes here
         -- refer to the configuration section below

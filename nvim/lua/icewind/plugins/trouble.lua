@@ -1,5 +1,5 @@
 return {
-    "folke/trouble.nvim",
+    src = "folke/trouble.nvim",
     keys = {
         {
             "<leader>xx",

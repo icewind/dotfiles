@@ -1,6 +1,5 @@
 return {
-    "icewind/floatnotes.nvim",
-    event = "VeryLazy",
+    src = "icewind/floatnotes.nvim",
     config = function()
         require("floatnotes").setup({
             global_notes_file_path = os.getenv("GLOBAL_NOTES_PATH"),

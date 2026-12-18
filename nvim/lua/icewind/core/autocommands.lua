@@ -1,4 +1,4 @@
--- Mostly taken from lazyvim config
+-- General editor autocommands
 
 local function augroup(name)
     return vim.api.nvim_create_augroup("my_autocommands_" .. name, { clear = true })

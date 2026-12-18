@@ -189,7 +189,7 @@ local setup_none_ls = function()
 end
 
 return {
-    "neovim/nvim-lspconfig",
+    src = "neovim/nvim-lspconfig",
     dependencies = {
         "mason-org/mason.nvim",
         "mason-org/mason-lspconfig.nvim",

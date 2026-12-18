@@ -1,11 +1,7 @@
 return {
-    "nvim-treesitter/nvim-treesitter-textobjects",
-    branch = "main",
-    event = { "BufReadPost", "BufNewFile" },
+    src = "nvim-treesitter/nvim-treesitter-textobjects",
+    version = "main",
     dependencies = { "nvim-treesitter/nvim-treesitter" },
-    init = function()
-        -- `no_plugin_maps` is unrelated to this plugin; remove the stale global.
-    end,
     config = function()
         local select = require("nvim-treesitter-textobjects.select")
         local move = require("nvim-treesitter-textobjects.move")

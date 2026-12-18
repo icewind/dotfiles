@@ -1,7 +1,6 @@
 -- http client
 return {
-    "mistweaverco/kulala.nvim",
-    ft = { "http", "rest" },
+    src = "mistweaverco/kulala.nvim",
     opts = {
         -- your configuration comes here
         global_keymaps = true,

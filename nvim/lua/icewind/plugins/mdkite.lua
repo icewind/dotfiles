@@ -1,5 +1,5 @@
 return {
-    "selimacerbas/mdkite.nvim",
+    src = "selimacerbas/mdkite.nvim",
     dependencies = { "selimacerbas/kitehost.nvim" },
     config = function()
         require("mdkite").setup({

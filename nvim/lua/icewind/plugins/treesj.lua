@@ -1,6 +1,5 @@
 return {
-    "Wansmer/treesj",
-    keys = { "<leader>bm", "<leader>bj", "<leader>bs" },
+    src = "Wansmer/treesj",
     dependencies = { "nvim-treesitter/nvim-treesitter" },
     config = function()
         require("treesj").setup({

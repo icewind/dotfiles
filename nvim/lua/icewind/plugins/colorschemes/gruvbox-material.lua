@@ -1,7 +1,5 @@
 return {
-    "sainnhe/gruvbox-material",
-    lazy = true,
-    priority = 1000,
+    src = "sainnhe/gruvbox-material",
     init = function()
         vim.g.gruvbox_material_enable_italic = 0
         vim.g.gruvbox_material_background = "soft"
